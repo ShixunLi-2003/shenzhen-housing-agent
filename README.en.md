@@ -1,6 +1,6 @@
 # Shenzhen Housing Agent
 
-[中文](README.md) · [Evaluation](#evaluation) · [Architecture](#architecture)
+[中文版](README.md#中文版) · [Evaluation](#evaluation) · [Architecture](#architecture)
 
 Select a district on the map and ask what a price represents. The agent carries the location and time filters into a read-only query, checks the evidence, and explains which conclusions the data supports.
 
